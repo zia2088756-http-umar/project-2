@@ -1,0 +1,21 @@
+nav {
+    display : flex;
+    justify-content: space-between;
+    background-color: rgb(232, 107, 107);
+    padding: 0 8px;
+    height: 70px;
+
+}
+
+nav ul {
+    display : flex;
+    list-style-type: none;
+    justify-content: center;
+    gap : 20px;
+    font-weight: 500px;
+    font-size: 25px;
+}
+
+nav img {
+    height : 70px;
+}
